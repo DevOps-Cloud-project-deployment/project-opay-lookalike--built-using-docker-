@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sammy OPay – Wallet</title>
+
+  <style>
+    :root {
+      --bg-dark: #121212;
+      --card-dark: #1e1e1e;
+      --opay-green: #21d19f;
+      --text-light: #ffffff;
+      --text-muted: #9ca3af;
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding-bottom: 80px;
+    }
+
+    header {
+      padding: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #333;
+    }
+
+    .balance-card {
+      background: var(--opay-green);
+      margin: 16px;
+      padding: 18px;
+      border-radius: var(--radius);
+      color: #003b2f;
+    }
+
+    .balance-card .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .balance {
+      font-size: 26px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .add-money {
+      background: #0b3d2e;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .action-box {
+      background: var(--card-dark);
+      margin: 16px;
+      padding: 16px;
+      border-radius: var(--radius);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+    }
+
+    .action-box div {
+      padding: 10px 0;
+      font-size: 13px;
+    }
+
+    .action-box span {
+      display: block;
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .card {
+      background: var(--card-dark);
+      margin: 16px;
+      padding: 16px;
+      border-radius: var(--radius);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      text-align: center;
+    }
+
+    .service span {
+      display: block;
+      background: #2a2a2a;
+      width: 48px;
+      height: 48px;
+      line-height: 48px;
+      border-radius: 50%;
+      margin: 0 auto 6px;
+    }
+
+    .service {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .promo {
+      background: linear-gradient(135deg, #0f5132, #1e8f6f);
+      padding: 16px;
+      border-radius: var(--radius);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .promo button {
+      background: var(--opay-green);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #0f0f0f;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      border-top: 1px solid #222;
+    }
+
+    footer div {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    footer .active {
+      color: var(--opay-green);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="profile">
+      <div class="avatar"></div>
+      <div>Hi, Sammy opay</div>
+    </div>
+    <div>🔔</div>
+  </header>
+
+  <!-- Balance Card -->
+  <div class="balance-card">
+    <div class="row">
+      <div>Available Balance</div>
+      <div>Transaction History ›</div>
+    </div>
+    <div class="row" style="margin-top:10px;">
+      <div class="balance">$100,000,000,000.00</div>
+      <button class="add-money">+ Add Money</button>
+    </div>
+  </div>
+
+  <!-- Transfer Actions -->
+  <div class="action-box">
+    <div><span>👤</span>To OPay</div>
+    <div><span>🏦</span>To Bank</div>
+    <div><span>⬇️</span>Withdraw</div>
+  </div>
+
+  <!-- Services -->
+  <div class="card">
+    <div class="services">
+      <div class="service"><span>📞</span>Airtime</div>
+      <div class="service"><span>📶</span>Data</div>
+      <div class="service"><span>🎰</span>Betting</div>
+      <div class="service"><span>📺</span>TV</div>
+      <div class="service"><span>🔒</span>Safebox</div>
+      <div class="service"><span>💰</span>Loan</div>
+      <div class="service"><span>🎁</span>Invitation</div>
+      <div class="service"><span>➕</span>More</div>
+    </div>
+  </div>
+
+  <!-- Promo -->
+  <div class="card">
+    <div class="promo">
+      <div>
+        <strong>Saving Challenge 2026</strong><br />
+        <small>Start small daily, finish big</small>
+      </div>
+      <button>Go</button>
+    </div>
+  </div>
+
+  <!-- Bottom Nav -->
+  <footer>
+    <div class="active">Home</div>
+    <div>Rewards</div>
+    <div>Finance</div>
+    <div>Cards</div>
+    <div>Me</div>
+  </footer>
+
+</body>
+</html>
